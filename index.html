@@ -1729,9 +1729,9 @@ const I18N = {
    the server keep working on a flat id → quantity map and nothing downstream
    had to learn about sizes. Codes: hundreds = beekeeper, units = size. */
 const PRODUCTS = [
-  {id:1, sku:1, farm:'Apicoltura Cazzola', soon:true, emoji:'🍯', img:'prodotti/cazzola-acacia.webp',
+  {id:1, sku:1, farm:'Apicoltura Cazzola', emoji:'🍯', img:'prodotti/cazzola-acacia.webp',
    tastes:['floral'],
-   sizes:[{sku:101, g:100, price:14.90, stock:0}],
+   sizes:[{sku:101, g:100, price:14.90, stock:10}],
    cat:{it:'Delicato',en:'Delicate'},
    name:{it:'Favo di Acacia',en:'Acacia Comb'},
    region:{it:'Emilia-Romagna',en:'Emilia-Romagna'},
@@ -1789,7 +1789,7 @@ const FARMERS = [
    desc:{it:'Una realtà giovane: dal 2015, fra l\'alto lago di Como e le montagne che lo chiudono. Il nome viene da El Veler, la località di Pianello del Lario dove è stata messa la prima arnia, a quattrocento metri – e le arnie del loro progetto di adozione portano il nome delle cime sopra i boschi dove le api bottinano. Fanno tiglio, castagno, millefiori, acacia e qualche volta melata, e da qualche anno allevano anche api regine di razza ligustica. Un ambiente, dicono loro, de muntagn e acqua dulza: duro, e proprio per questo capace di dare soddisfazioni.',
          en:'A young operation: since 2015, between the upper reaches of Lake Como and the mountains that close it in. The name comes from El Veler, the spot at Pianello del Lario where the first hive was placed, four hundred metres up – and the hives in their adoption scheme are named after the peaks above the woods where the bees forage. They make linden, chestnut, wildflower, acacia and sometimes honeydew, and for a few years now they have also been raising Ligustica queens. A landscape, as they put it, de muntagn e acqua dulza: hard, and generous for exactly that reason.'}},
 
-  {emoji:'🍯', name:'Apicoltura Cazzola', products:1, soon:true,
+  {emoji:'🍯', name:'Apicoltura Cazzola', products:1, img:'apicoltori/cazzola.webp',
    loc:{it:'Altedo di Malalbergo, Bologna',en:'Altedo di Malalbergo, Bologna'},
    desc:{it:'Un\'apicoltura della pianura bolognese che ha fatto una scelta rara: lasciare il miele dove le api lo mettono. Invece di estrarlo con la centrifuga, raccolgono il favo intero e lo confezionano così, con la cera ancora sigillata. È un modo di lavorare che costa di più e rende di meno – l\'ape deve ricostruire il favo da zero a ogni raccolta, mentre nell\'apicoltura normale lo stesso telaio si riusa per anni – ma dà un prodotto che non si può imitare: il miele non ha mai visto l\'aria, non è stato scaldato, non è passato da nessun filtro.',
          en:'A beekeeping operation on the Bologna plain that made an unusual choice: leave the honey where the bees put it. Instead of spinning it out, they take the whole comb and pack it as it is, still sealed in its wax. It costs more and yields less – the bees must rebuild the comb from scratch at every harvest, where ordinary beekeeping reuses the same frame for years – but it gives something that cannot be imitated: honey that has never met the air, never been warmed, never passed through a filter.'}},
