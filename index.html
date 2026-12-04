@@ -1836,7 +1836,7 @@ const money = v => '€' + v.toFixed(2).replace('.', T().dec);
 
 // Same two numbers as SHIPPING_FEE and FREE_SHIPPING_FROM in server/index.js,
 // which is what actually charges: change them together.
-const SHIPPING = { fee: 4.90, freeFrom: 35 };
+const SHIPPING = { fee: 5.90, freeFrom: 35 };
 const shippingFor = subtotal => (subtotal >= SHIPPING.freeFrom ? 0 : SHIPPING.fee);
 const freeFromLabel = () => money(SHIPPING.freeFrom).replace(/[.,]00$/, '');
 const el = id => document.getElementById(id);
