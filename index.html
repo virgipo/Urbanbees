@@ -832,15 +832,16 @@ a{color:inherit;text-decoration:none}
 /* ---------- hotels, retreats, events ---------- */
 .ev-hero{background:var(--tint)}
 .ev-hero-in{
-  display:grid;grid-template-columns:minmax(0,760px);
+  display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;
   gap:56px;align-items:center;padding-top:64px;padding-bottom:64px;
 }
 .ev-hero-text h1{
   font-size:clamp(32px,4.6vw,54px);font-weight:600;line-height:1.06;
   letter-spacing:-.03em;margin:16px 0 20px;
 }
-.ev-hero-text p{font-size:17px;line-height:1.7;color:var(--ink-2);max-width:48ch}
-.ev-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.ev-hero-text{max-width:900px}
+.ev-hero-text p{font-size:17px;line-height:1.7;color:var(--ink-2);max-width:60ch;margin:0 auto}
+.ev-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
 .ev-ctas .btn{width:auto;padding:14px 26px;text-decoration:none;display:inline-block}
 
 .ev-block{padding:72px 0 0}
