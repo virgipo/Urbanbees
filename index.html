@@ -832,7 +832,7 @@ a{color:inherit;text-decoration:none}
 /* ---------- hotels, retreats, events ---------- */
 .ev-hero{background:var(--tint)}
 .ev-hero-in{
-  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+  display:grid;grid-template-columns:minmax(0,760px);
   gap:56px;align-items:center;padding-top:64px;padding-bottom:64px;
 }
 .ev-hero-text h1{
@@ -842,8 +842,6 @@ a{color:inherit;text-decoration:none}
 .ev-hero-text p{font-size:17px;line-height:1.7;color:var(--ink-2);max-width:48ch}
 .ev-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .ev-ctas .btn{width:auto;padding:14px 26px;text-decoration:none;display:inline-block}
-.ev-hero-img{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:1/1}
-.ev-hero-img img{width:100%;height:100%;object-fit:cover;display:block}
 
 .ev-block{padding:72px 0 0}
 .ev-h2{font-size:clamp(24px,3vw,32px);font-weight:600;letter-spacing:-.02em;margin-bottom:28px}
@@ -894,7 +892,6 @@ a{color:inherit;text-decoration:none}
 @media (max-width:900px){
   .ev-hero-in,.ev-offer{grid-template-columns:1fr;gap:32px}
   .ev-hero-in{padding-top:36px;padding-bottom:44px}
-  .ev-hero-img{aspect-ratio:4/3}
   .ev-offer-img{aspect-ratio:4/5}
   .ev-uses{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ev-steps{grid-template-columns:1fr}
@@ -1214,9 +1211,6 @@ a{color:inherit;text-decoration:none}
             <a class="btn btn-outline" id="ev-ig-top" href="https://www.instagram.com/urbanbees.it/" target="_blank" rel="noopener"></a>
           </div>
         </div>
-        <figure class="ev-hero-img">
-          <img src="eventi/servizio.webp" alt="" id="ev-hero-img">
-        </figure>
       </div>
     </div>
 
