@@ -50,7 +50,7 @@ browser. Change one, change the other. `server/README.md` has the details.
 
 ## Payments and orders
 
-- Stripe is **live**. Card only; Italy only; shipping 4,90 € below 35 €, free
+- Stripe is **live**. Card only; Italy only; shipping 5,90 € below 35 €, free
   from 35 € (`SHIPPING_FEE` / `FREE_SHIPPING_FROM` in the server, mirrored in
   the page).
 - **Order notifications come from Zapier**, outside this repository. Do not

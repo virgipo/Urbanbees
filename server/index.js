@@ -21,7 +21,7 @@ const stripe = new Stripe(STRIPE_SECRET_KEY);
 // Shipping: a flat fee on small orders, free from a threshold. The storefront
 // shows the same two numbers in the cart (SHIPPING in index.html), so change
 // them together.
-const SHIPPING_FEE = 4.90;
+const SHIPPING_FEE = 5.90;
 const FREE_SHIPPING_FROM = 35;
 const shippingFor = subtotal => (subtotal >= FREE_SHIPPING_FROM ? 0 : SHIPPING_FEE);
 const priceById = new Map(prices.map(p => [p.id, p]));
